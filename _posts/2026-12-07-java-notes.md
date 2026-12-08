@@ -48,8 +48,8 @@ Readme file
         System.out.println = This is one function that provid print on output screen.
 
 ### How Java Work:
-
-/* img
+---
+![Java Work](https://github.com/user-attachments/assets/0a6ebe0c-5838-4324-b7f8-a4b53d1ba136)
 
 * Image Explanation:
 
@@ -70,7 +70,8 @@ Readme file
 * The compiler (javac) changes the source code into bytecode.
 * the interpreter (JVM) runs that bytecode on any computer.
 
-/* img
+![Compiler and Interpreter](https://github.com/user-attachments/assets/f431d40e-fae5-4118-a26b-45a00fa5d901)
+
 
 ### JDK[Java Development Kit] & JRE[Java Runtime Environment]:
 
@@ -85,7 +86,7 @@ Readme file
 * When we download the JDK, it gives JRE & JVM. 
 * It includes components like a compiler, a debugger, and other tools for developing a Java Program.
 
-/* img
+![JDK Made](https://github.com/user-attachments/assets/d60ffd83-eaae-4fbe-8f49-9b3f0e4c87d9)
 
 #### Difference Between JVM, JRE, JDK
 
