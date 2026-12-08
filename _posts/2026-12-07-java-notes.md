@@ -103,14 +103,14 @@ Readme file
   2. Non-Primitive Types
 
     Primitive Types:
-        * Basic data types.
-        * Java has 8 primitive types.
-        * They store simple values directly.
+        - Basic data types.
+        - Java has 8 primitive types.
+        - They store simple values directly.
 
 	  Non-Primitive Types:
-        * Reference data types.
-        * They are used to store complex data.
-        * Examples: String, Array, Class and Interface.
+        - Reference data types.
+        - They are used to store complex data.
+        - Examples: String, Array, Class and Interface.
 
 | Primitive Types | Non-Primitive Types |
 | --- | --- |
@@ -119,3 +119,5 @@ Readme file
 | Character | Interfaces |
 | Boolean | Strings |
 | — | Enums |
+
+![Data Type](https://github.com/user-attachments/assets/de13ed31-3a1c-47ac-b039-b3797e9c1894)
