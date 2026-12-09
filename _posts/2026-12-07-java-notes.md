@@ -163,7 +163,7 @@ Readme file
 
 #### 1. Conditional Statements 
 
-##### - Many type of Conditional Statements in Java all are following...
+##### •  Many type of Conditional Statements in Java all are following...
 
 1. if Statement: 
   * Executes a block of code only when a specified condition is true.
@@ -289,3 +289,82 @@ Readme file
                 System.out.println("Other day");
         }
 
+| **Construct** | **Best Used For** |
+|---|---|
+| **`if` / `if-else`** | Single conditions, ranges (`>` or `<`), and complex boolean logic (`&&`, `\|\|`). |
+| **`if-else-if`** | Checking several distinct conditions sequentially. |
+| **`switch`** | Comparing a single variable (integers, strings, enums) against fixed values. |
+| **Ternary (`? :`)** | Assigning a value quickly based on a single true/false check. |
+
+#### 1. Looping Statements 
+
+##### •  Many type of Looping Statements in Java all are following...
+
+
+1. The for Loop
+* Use a for loop when you know the exact number of times you want to iterate. It combines initialization, condition checking, and updating into a single line.
+
+        - Syntax:
+          for (initialization; condition; update) {
+              // Code to execute
+          }
+
+* Example with Code:
+
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("Count: " + i);
+        }
+
+2. The Enhanced for Loop (for-each)
+* Use this loop to easily iterate through elements in an array or a collection (like an ArrayList) without managing an index variable.
+
+        - Syntax:
+          for (dataType item : arrayOrCollection) {
+              // Code to execute
+          }
+
+* Example with Code:
+
+        String[] fruits = {"Apple", "Banana", "Mango"};
+        for (String fruit : fruits) {
+            System.out.println(fruit);
+        }
+
+3. The while Loop
+* Use a while loop when you do not know the exact number of iterations beforehand and want the loop to run as long as a specific condition holds true. The condition is checked before the code runs.
+
+        - Syntax:
+          while (condition) {
+              // Code to execute
+          }
+
+* Example with Code:
+
+        int i = 1;
+        while (i <= 5) {
+            System.out.println("Count: " + i);
+            i++;
+        }
+
+4. The do-while Loop
+* Use a do-while loop when you want the code block to execute at least once, regardless of whether the condition is true or false. The condition is checked after the code runs.
+
+        - Syntax:
+          do {
+              // Code to execute
+          } while (condition);
+
+* Example with Code:
+
+        int i = 6;
+        do {
+            System.out.println("This prints once even though i > 5");
+            i++;
+        } while (i <= 5);
+
+| **Loop Type** | **Best Used When...** |
+|---|---|
+| **`for`** | You know the exact number of iterations. |
+| **`for-each`** | You are reading every item in an array or collection. |
+| **`while`** | Iterations depend on a dynamic condition (may run 0 times). |
+| **`do-while`** | The code must run at least once (e.g., user input menus). |
