@@ -161,25 +161,131 @@ Readme file
 
 ### Conditional Statements and Looping
 
-#### Conditional Statements 
+#### 1. Conditional Statements 
 
-* if, else & else if
+##### - Many type of Conditional Statements in Java all are following...
 
-      if (condition){
-        // block of code
-      }elseif (codition){
-        // block of code
-      }else{
-        // block of code
-      }
+1. if Statement: 
+  * Executes a block of code only when a specified condition is true.
+      
+        - Syntax:
+          if (condition){
+            // Block of Code
+          }
 
 * Example with Code:
 
-    int age = 19;
-    if (age >= 18) {
-        System.out.println("You can Drive!");
-    } else if (age < 18) {
-        System.out.println("You can't Drive!");
-    } else {
-        System.out.println("Invalid Age!");
-    }
+      int age = 20;
+      if (age >= 18) {
+          System.out.println("Eligible to vote.");
+      }
+
+2. if-else Statement: 
+  * Executes one block of code if the condition is true, and an alternative block if it is false.
+      
+        - Syntax:
+          if (condition){
+            // Block of Code
+          }else{
+            // Block of Code
+          }
+
+* Example with Code:
+
+        int number = 7;
+        if (number % 2 == 0) {
+            System.out.println("Even");
+        } else {
+            System.out.println("Odd");
+        }
+
+3. if-elseif-else Statement: 
+  * Evaluates multiple conditions from top to bottom. As soon as a true condition is found, its block runs and the rest are skipped
+      
+        - Syntax:
+          if (condition){
+            // Block of Code
+          }elseif{
+            // Block of Code
+          }else{
+            // Block of Code
+          }
+
+* Example with Code:
+
+        int score = 85;
+        if (score >= 90) {
+            System.out.println("Grade: A");
+        } else if (score >= 80) {
+            System.out.println("Grade: B");
+        } else {
+            System.out.println("Grade: C");
+        }
+
+4. Nested if
+* Places an if (or if-else) statement inside another if block to check dependent, multi-layered conditions.
+
+        - Syntax:
+          if (condition){
+              if (condition){
+                // Block of Code
+              }
+            // Block of Code
+          }
+  
+* Example with Code:
+
+        int age = 25;
+        boolean hasLicense = true;
+        
+        if (age >= 18) {
+            if (hasLicense) {
+                System.out.println("Allowed to drive.");
+            }
+        }
+
+
+5. Ternary Operator (? :)
+* A shorthand one-line alternative for simple if-else assignments.
+
+        - Syntax:
+          variable = (condition) ? valueIfTrue : valueIfFalse;
+
+  
+* Example with Code:
+
+        int a = 10, b = 20;
+        int max = (a > b) ? a : b;
+
+6. switch Statement
+* Tests a single variable against multiple constant case values. Use break to prevent execution from "falling through" into the next case, and default as a fallback.
+
+        - Syntax:
+            switch (expression) {
+                case value1:
+                    // Code block if expression == value1
+                    break;
+                case value2:
+                    // Code block if expression == value2
+                    break;
+                default:
+                    // Code block if no cases match (optional)
+            }
+
+* Example with Code:
+
+        int day = 3;
+        switch (day) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            default:
+                System.out.println("Other day");
+        }
+
