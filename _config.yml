@@ -16,7 +16,7 @@ timezone: Asia/Kolkata
 
 title: Ruta Jogani # the main title
 
-tagline: Collection of Ruta's Blogs # it will display as the subtitle
+tagline: Exploring new technologies, and improving knowledge with AI. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Technical learnings and collection of blogs from Ruta.
@@ -40,10 +40,10 @@ social:
   links:
     # The first element serves as the copyright owner's link
     - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    - https://github.com/rutajogani # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://www.linkedin.com/in/ruta-jogani-93514a418/
 
 # Site Verification Settings
 webmaster_verifications:
