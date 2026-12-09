@@ -120,4 +120,66 @@ Readme file
 | Boolean | Strings |
 | — | Enums |
 
-![Data Type](https://github.com/user-attachments/assets/de13ed31-3a1c-47ac-b039-b3797e9c1894)
+![Data Type](https://github.com/user-attachments/assets/f5ab7cba-6048-4a24-87e8-f013901baf21)
+
+* Example with Code: 
+      
+      class DataTypes {
+        public static void main(String[] args) {
+          byte b = 500;
+          short s = 50000;
+          int i = 150000;
+          long l = 123456789L;
+          float f = 5.75f;
+          double d = 21.99;
+          char c = 'D';
+          boolean pass = true;
+          
+          System.out.println("byte : " + b);
+          System.out.println("short : " + s);
+          System.out.println("int : " + i);
+          System.out.println("long : " + l);
+          System.out.println("float : " + f);
+          System.out.println("double : " + d);
+          System.out.println("char : " + c);
+          System.out.println("boolean : " + pass);
+          }
+      }
+
+* Output:
+
+      byte : 500
+      short : 50000
+      int : 150000
+      long : 123456789
+      float : 5.75
+      double : 21.99
+      char : D
+      boolean : true
+
+* All DataType together on above example...
+
+### Conditional Statements and Looping
+
+#### Conditional Statements 
+
+* if, else & else if
+
+      if (condition){
+        // block of code
+      }elseif (codition){
+        // block of code
+      }else{
+        // block of code
+      }
+
+* Example with Code:
+
+    int age = 19;
+    if (age >= 18) {
+        System.out.println("You can Drive!");
+    } else if (age < 18) {
+        System.out.println("You can't Drive!");
+    } else {
+        System.out.println("Invalid Age!");
+    }
