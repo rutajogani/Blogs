@@ -368,3 +368,109 @@ Readme file
 | **`for-each`** | You are reading every item in an array or collection. |
 | **`while`** | Iterations depend on a dynamic condition (may run 0 times). |
 | **`do-while`** | The code must run at least once (e.g., user input menus). |
+
+### Escape Sequences:
+
+* special character literals that start with \
+
+| **Escape Sequence** | **Meaning**       |
+| ------------------- | ----------------- |
+| `\n`                | New line          |
+| `\t`                | Tab space         |
+| `\\`                | Backslash         |
+| `\'`                | Single quote      |
+| `\"`                | Double quote      |
+| `\b`                | Backspace         |
+| `\r`                | Carriage return   |
+
+### Operator in Java:
+* Java operators are special symbols that perform operations on one, two, or three operands and return a result.
+
+1. Arithmetic operators
+* Used for basic mathematical calculations.
+
+| **Operator** | **Meaning**          | **Example** | **Result** |
+|--------------|----------------------|-------------|------------|
+| `+`          | Addition             | `a + b`     | `13`       |
+| `-`          | Subtraction          | `a - b`     | `7`        |
+| `*`          | Multiplication      | `a * b`     | `30`       |
+| `/`          | Division             | `a / b`     | `3`        |
+| `%`          | Modulus (remainder)  | `a % b`     | `1`        |
+
+2. Relational operators
+* The result is always true or false
+* Compare two values and always return a boolean (true or false).
+
+| **Operator** | **Meaning**                  | **Example** | **Result** |
+|--------------|------------------------------|-------------|------------|
+| `==`         | Equal to                     | `a == b`    | `false`    |
+| `!=`         | Not equal to                 | `a != b`    | `true`     |
+| `>`          | Greater than                 | `a > b`     | `true`     |
+| `<`          | Less than                    | `a < b`     | `false`    |
+| `>=`         | Greater than or equal to     | `a >= b`    | `true`     |
+| `<=`         | Less than or equal to        | `a <= b`    | `false`    |
+
+3. Logical operators
+* Join two or more conditions.
+* Used to combine multiple boolean expressions, typically in if statements and loops.
+
+| **Operator** | **Meaning**                              | **Example**       | **Result** |
+|--------------|------------------------------------------|-------------------|------------|
+| `&&`         | AND: true only if both are true          | `(a > 5 && b > 5)` | `false`   |
+| `\|\|`         | OR: true if any one is true               | `(a > 5 \|\| b > 5)` | `true`    |
+| `!`          | NOT: turns true into false and false into true | `!(a > 5)` | `false` |
+
+
+4. Assignment operators
+* Used to assign values to variables, often combining an operation with assignment.
+
+| **Operator** | **Example** | **Same as**       |
+|--------------|-------------|-------------------|
+| `=`          | `a = 10`    | a gets the value 10 |
+| `+=`         | `a += 5`    | `a = a + 5`       |
+| `-=`         | `a -= 5`    | `a = a - 5`       |
+| `*=`         | `a *= 5`    | `a = a * 5`       |
+| `/=`         | `a /= 5`    | `a = a / 5`       |
+| `%=`         | `a %= 5`    | `a = a % 5`       |
+
+5. Increment and decrement operators:
+* ++ increases the value by 1, and -- decreases it by 1.
+* Pre-increment ( ++a ): first increase, then use the value.
+* Post-increment ( a++ ): first use the value, then increase.
+
+* Example with Code:
+
+        int a = 5;
+        int x = ++a; // a becomes 6, then x = 6
+        int y = a++; // y = 6, then a becomes 7
+
+    🧠 Memory trick: ++a = "add first, then use" · a++ = "use first, then add".
+
+6. Bitwise Operators:
+* work on bits, 0 and 1. 
+* Here p = 5 (0101) and q = 3 (0011).
+
+| **Operator** | **Meaning** | **Example** | **Result** |
+|--------------|-------------|-------------|------------|
+| `&` | Bitwise AND | `p & q` | `1 (0001)` |
+| `\|` | Bitwise OR | `p \| q` | `7 (0111)` |
+| `^` | Bitwise XOR | `p ^ q` | `6 (0110)` |
+| `~` | Bitwise NOT (complement) | `~p` | `-6` |
+| `<<` | Left shift | `p << 1` | `10` |
+| `>>` | Right shift | `p >> 1` | `2` |
+| `>>>` | Unsigned right shift | `-8 >>> 28` | `15` |
+
+7. Conditional (ternary) Operator ? :
+* Syntax: variable = (condition) ? value1 : value2; 
+* If the condition is true, value1 is used; otherwise value2.
+* Example with Code:
+
+        int a = 10, b = 20;
+        int max = (a > b) ? a : b; // max = 20
+
+8. Instanceof Operator:
+* checks whether an object belongs to a class.
+* Example with Code:
+
+        String s = "Java";
+        boolean r = s instanceof String; // true
